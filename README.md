@@ -36,3 +36,8 @@ python src/main.py
 ## Autor
 
 Paul Montes - [github.com/paulmontes](https://github.com/paulmontes)
+
+## Domicilios
+
+- Horario: lunes a sábado, de 8:00 a.m. a 6:00 p.m.
+- Barrio que cubre: Laureles
